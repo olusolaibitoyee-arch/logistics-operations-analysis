@@ -9,14 +9,14 @@ This project studied delivery performance for a logistics operation using record
 ## Tools
 
 - Microsoft Excel (Power Query) for cleaning
-- SQL Server Management Studio (SSMS) for cleaning, joining, and modelling
+- SQL Server Management Studio (SSMS) for cleaning, joining, and modeling
 - SQL for queries
 - Python (pandas) for analysis
 - Power BI (DAX, Power Query) for the dashboard
 
 ## What I did
 
-- Cleaned, joined, and modelled 14 relational datasets covering customers, drivers, facilities, fuel, trips, and trucks.
+- Cleaned, joined, and modeled 14 relational datasets covering customers, drivers, facilities, fuel, trips, and trucks.
 - Checked the data for missing values, repeated records, and values that did not match across tables before joining them.
 - Wrote SQL queries and Python (pandas) scripts to evaluate on-time delivery, fleet utilization, fuel spend, and safety claims.
 - Built a 5-page Power BI dashboard: Executive Overview, Delivery Performance, Fleet Utilization, Driver Performance, and Financial Performance.
@@ -31,7 +31,7 @@ This project studied delivery performance for a logistics operation using record
 
 ## Recommendation
 
-Start with dock scheduling. If trucks are booked into time slots and loaded on arrival, waiting time should fall and on-time delivery should rise with it. Wait time should also be tracked by terminal every month, so managers can see which sites improve and which do not.
+Start with dock scheduling. If trucks are booked into time slots and loaded on arrival, waiting time should fall and on-time delivery should rise with it. Wait time should also be tracked by facility every month, so managers can see which sites improve and which do not.
 
 ## Definitions and corrections
 
